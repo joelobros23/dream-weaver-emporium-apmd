@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Weaver Emporium - Your Dreams</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans leading-normal tracking-normal antialiased">
+
+    <!-- Header -->
+    <header class="bg-indigo-950 shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold text-teal-400 hover:text-teal-300 transition duration-300">Dream Weaver Emporium</a>
+            <div class="flex items-center space-x-6">
+                <a href="dreams.html" class="text-lg font-semibold text-white hover:text-teal-400 transition duration-300">Browse Dreams</a>
+                <a href="commission.html" class="text-lg font-semibold text-white hover:text-teal-400 transition duration-300">Commission</a>
+                <a href="trade.html" class="text-lg font-semibold text-white hover:text-teal-400 transition duration-300">Trade</a>
+                <a href="cart.html" class="text-lg font-semibold text-white hover:text-teal-400 transition duration-300">Cart</a>
+                <a href="account.html" class="text-lg font-semibold text-white hover:text-teal-400 transition duration-300">Account</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        <h1 class="text-5xl font-extrabold text-center text-teal-400 mb-12">Explore the Dream Catalog</h1>
+
+        <!-- Search and Filter Section -->
+        <section class="mb-12 bg-gray-800 p-8 rounded-lg shadow-xl">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-end">
+                <div>
+                    <label for="search" class="block text-gray-300 text-lg font-medium mb-2">Search Dreams</label>
+                    <input type="text" id="search" placeholder="e.g., flying, calm forest, adventure" class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600 text-white focus:outline-none focus:ring-2 focus:ring-teal-400">
+                </div>
+                <div>
+                    <label for="type" class="block text-gray-300 text-lg font-medium mb-2">Dream Type</label>
+                    <select id="type" class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600 text-white focus:outline-none focus:ring-2 focus:ring-teal-400">
+                        <option value="">All Types</option>
+                        <option value="lucid">Lucid Adventures</option>
+                        <option value="restorative">Restorative Slumbers</option>
+                        <option value="fantasy">Fantasy Escapes</option>
+                        <option value="exploratory">Exploratory Journeys</option>
+                        <option value="comfort">Comforting Narratives</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="duration" class="block text-gray-300 text-lg font-medium mb-2">Duration</label>
+                    <select id="duration" class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600 text-white focus:outline-none focus:ring-2 focus:ring-teal-400">
+                        <option value="">Any Duration</option>
+                        <option value="short">Short (1-2 hours)</option>
+                        <option value="medium">Medium (2-4 hours)</option>
+                        <option value="long">Long (4+ hours)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="mt-6 flex justify-end">
+                <button class="bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300 ease-in-out transform hover:scale-105">Apply Filters</button>
+            </div>
+        </section>
+
+        <!-- Dream Listings -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+            <!-- Dream Card 1 -->
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="https://images.pexels.com/photos/36070381/pexels-photo-36070381.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dream image showing a serene landscape with ethereal lights" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h2 class="text-3xl font-bold text-teal-400 mb-3">Whispers of the Astral Forest</h2>
+                    <p class="text-gray-300 mb-4">A vivid lucid adventure through a forest where trees glow and ancient spirits whisper secrets. Explore hidden groves and fly among stardust. Truly immersive.</p>
+                    <div class="flex justify-between items-center text-gray-400 text-sm mb-4">
+                        <span>Type: Lucid Adventure</span>
+                        <span>Duration: ~3 hours</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-white">$120</span>
+                        <button class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-5 rounded-lg transition duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dream Card 2 -->
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="https://images.pexels.com/photos/36198125/pexels-photo-36198125.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dream image showing a calm ocean sunset" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h2 class="text-3xl font-bold text-teal-400 mb-3">Oceanic Embrace</h2>
+                    <p class="text-gray-300 mb-4">A deeply restorative slumber. Drift on calm, moonlit waters, hearing the gentle lull of waves and feeling ultimate peace. Perfect for stress relief.</p>
+                    <div class="flex justify-between items-center text-gray-400 text-sm mb-4">
+                        <span>Type: Restorative Slumber</span>
+                        <span>Duration: ~5 hours</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-white">$90</span>
+                        <button class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-5 rounded-lg transition duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dream Card 3 -->
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="https://images.pexels.com/photos/1535907/pexels-photo-1535907.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dream image showing a whimsical, cloudy landscape" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h2 class="text-3xl font-bold text-teal-400 mb-3">Cloud Kingdom Explorer</h2>
+                    <p class="text-gray-300 mb-4">An exploratory journey through a whimsical realm of floating islands and friendly cloud creatures. Discover hidden waterfalls and rainbow bridges.</p>
+                    <div class="flex justify-between items-center text-gray-400 text-sm mb-4">
+                        <span>Type: Exploratory Journey</span>
+                        <span>Duration: ~4 hours</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-white">$110</span>
+                        <button class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-5 rounded-lg transition duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dream Card 4 -->
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="https://images.pexels.com/photos/21904486/pexels-photo-21904486.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dream image showing a cozy, warm, and inviting bedroom setting" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h2 class="text-3xl font-bold text-teal-400 mb-3">Warm Hearth Story</h2>
+                    <p class="text-gray-300 mb-4">A comforting narrative where you are safe by a crackling fireplace, listening to soothing stories. Perfect for a gentle, anxiety-free sleep.</p>
+                    <div class="flex justify-between items-center text-gray-400 text-sm mb-4">
+                        <span>Type: Comforting Narrative</span>
+                        <span>Duration: ~2 hours</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-white">$75</span>
+                        <button class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-5 rounded-lg transition duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dream Card 5 -->
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="https://images.pexels.com/photos/7818109/pexels-photo-7818109.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dream image showing a mysterious, enchanting doorway in a magical forest" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h2 class="text-3xl font-bold text-teal-400 mb-3">Gateway to Eldoria</h2>
+                    <p class="text-gray-300 mb-4">Step through a magical portal into the ancient elven kingdom of Eldoria. A fantasy escape filled with wonder, ancient lore, and noble quests.</p>
+                    <div class="flex justify-between items-center text-gray-400 text-sm mb-4">
+                        <span>Type: Fantasy Escape</span>
+                        <span>Duration: ~4.5 hours</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-white">$135</span>
+                        <button class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-5 rounded-lg transition duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dream Card 6 -->
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="https://images.pexels.com/photos/7818108/pexels-photo-7818108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dream image showing a serene nighttime scene with stars and a calm body of water" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h2 class="text-3xl font-bold text-teal-400 mb-3">Starlight Serenade</h2>
+                    <p class="text-gray-300 mb-4">A tranquil restorative dream, floating under a sky full of shimmering stars, accompanied by soft, ambient music. Perfect for deep relaxation.</p>
+                    <div class="flex justify-between items-center text-gray-400 text-sm mb-4">
+                        <span>Type: Restorative Slumber</span>
+                        <span>Duration: ~3.5 hours</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-white">$85</span>
+                        <button class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-5 rounded-lg transition duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+             <!-- Dream Card 7 -->
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="https://images.pexels.com/photos/6202177/pexels-photo-6202177.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dream image showing a vibrant underwater scene with colorful coral and fish" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h2 class="text-3xl font-bold text-teal-400 mb-3">Deep Sea Discovery</h2>
+                    <p class="text-gray-300 mb-4">An exploratory dive into vibrant, bioluminescent coral reefs. Encounter mythical sea creatures and uncover sunken treasures in this breathtaking dream.</p>
+                    <div class="flex justify-between items-center text-gray-400 text-sm mb-4">
+                        <span>Type: Exploratory Journey</span>
+                        <span>Duration: ~3 hours</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-white">$100</span>
+                        <button class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-5 rounded-lg transition duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dream Card 8 -->
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="https://images.pexels.com/photos/35573749/pexels-photo-35573749.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dream image showing a futuristic cityscape at night with glowing elements" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h2 class="text-3xl font-bold text-teal-400 mb-3">Neo-Tokyo Nocturne</h2>
+                    <p class="text-gray-300 mb-4">A high-octane lucid adventure through a cyberpunk cityscape. Engage in thrilling chases, hack advanced systems, and explore neon-lit alleyways.</p>
+                    <div class="flex justify-between items-center text-gray-400 text-sm mb-4">
+                        <span>Type: Lucid Adventure</span>
+                        <span>Duration: ~2.5 hours</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-white">$145</span>
+                        <button class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-5 rounded-lg transition duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-indigo-950 text-gray-400 py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2023 Dream Weaver Emporium. All rights reserved.</p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="privacy.html" class="hover:text-teal-400 transition duration-300">Privacy Policy</a>
+                <a href="terms.html" class="hover:text-teal-400 transition duration-300">Terms of Service</a>
+                <a href="contact.html" class="hover:text-teal-400 transition duration-300">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
