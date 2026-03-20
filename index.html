@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Weaver Emporium - Your Custom Dream Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="https://images.pexels.com/photos/7818109/pexels-photo-7818109.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" type="image/jpeg">
+</head>
+<body class="font-sans text-gray-100 bg-gradient-to-br from-purple-900 via-indigo-900 to-blue-900 min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-indigo-950 bg-opacity-70 shadow-lg fixed w-full z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2">
+                <img src="https://images.pexels.com/photos/7818108/pexels-photo-7818108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dream Weaver Logo" class="h-10 w-10 rounded-full object-cover shadow-md">
+                <span class="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-purple-400 tracking-wide">Dream Weaver Emporium</span>
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#dreams" class="text-lg hover:text-purple-300 transition duration-300">Explore Dreams</a>
+                <a href="#commission" class="text-lg hover:text-purple-300 transition duration-300">Commission a Dream</a>
+                <a href="#trade" class="text-lg hover:text-purple-300 transition duration-300">Trade Dreams</a>
+                <a href="#about" class="text-lg hover:text-purple-300 transition duration-300">About Us</a>
+                <a href="#contact" class="text-lg hover:text-purple-300 transition duration-300">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-button" class="text-gray-100 focus:outline-none">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-indigo-900 bg-opacity-90 py-4">
+            <nav class="flex flex-col items-center space-y-4">
+                <a href="#dreams" class="text-lg hover:text-purple-300 transition duration-300">Explore Dreams</a>
+                <a href="#commission" class="text-lg hover:text-purple-300 transition duration-300">Commission a Dream</a>
+                <a href="#trade" class="text-lg hover:text-purple-300 transition duration-300">Trade Dreams</a>
+                <a href="#about" class="text-lg hover:text-purple-300 transition duration-300">About Us</a>
+                <a href="#contact" class="text-lg hover:text-purple-300 transition duration-300">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-24">
+        <!-- Hero Section -->
+        <section class="relative h-screen flex items-center justify-center text-center overflow-hidden">
+            <img src="https://images.pexels.com/photos/36198125/pexels-photo-36198125.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dreamy Background" class="absolute inset-0 w-full h-full object-cover blur-sm opacity-70">
+            <div class="absolute inset-0 bg-black opacity-60"></div>
+            <div class="relative z-10 p-8 max-w-4xl mx-auto">
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight text-transparent bg-clip-text bg-gradient-to-r from-teal-300 to-blue-300">
+                    Crafting Your Nocturnal Narratives
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-200 mb-10 leading-relaxed">
+                    Welcome to the Dream Weaver Emporium, where your deepest desires and wildest fantasies become vivid realities in the realm of sleep. Purchase, trade, or commission custom-made dreams.
+                </p>
+                <div class="space-x-4">
+                    <a href="#commission" class="inline-block bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700 text-white font-bold py-3 px-8 rounded-full text-lg shadow-xl transform hover:scale-105 transition duration-300">
+                        Commission a Dream
+                    </a>
+                    <a href="#dreams" class="inline-block bg-gray-700 bg-opacity-70 hover:bg-opacity-90 text-white font-bold py-3 px-8 rounded-full text-lg shadow-xl transform hover:scale-105 transition duration-300">
+                        Explore Dreams
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="py-20 bg-gradient-to-br from-indigo-950 to-purple-950 text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold mb-12 text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-teal-300">How It Works</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <div class="bg-white bg-opacity-10 p-8 rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition duration-300">
+                        <div class="mb-4 text-5xl text-purple-400">✨</div>
+                        <h3 class="text-2xl font-semibold mb-4 text-purple-200">1. Explore & Select</h3>
+                        <p class="text-gray-300 leading-relaxed">Browse our curated collection of dreams, from exhilarating adventures to peaceful slumbers. Each dream is a unique journey waiting to be experienced.</p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 p-8 rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition duration-300">
+                        <div class="mb-4 text-5xl text-blue-400">✍️</div>
+                        <h3 class="text-2xl font-semibold mb-4 text-blue-200">2. Commission or Trade</h3>
+                        <p class="text-gray-300 leading-relaxed">Can't find your perfect dream? Commission a custom one! Or, trade your old dreams for new ones with other dreamers in our vibrant community.</p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 p-8 rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition duration-300">
+                        <div class="mb-4 text-5xl text-pink-400">🌙</div>
+                        <h3 class="text-2xl font-semibold mb-4 text-pink-200">3. Experience & Share</h3>
+                        <p class="text-gray-300 leading-relaxed">Receive your dream and immerse yourself in a nocturnal narrative crafted just for you. Share your experiences, if you wish, and inspire others.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dream Categories Section -->
+        <section id="dreams" class="py-20 bg-gradient-to-br from-blue-900 to-indigo-900">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold mb-12 text-center text-transparent bg-clip-text bg-gradient-to-r from-pink-300 to-purple-300">Explore Our Dream Collections</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    <!-- Category 1 -->
+                    <div class="bg-white bg-opacity-15 rounded-xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                        <img src="https://images.pexels.com/photos/1535907/pexels-photo-1535907.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Lucid Adventures" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3 text-teal-200">Lucid Adventures</h3>
+                            <p class="text-gray-300 mb-4 leading-relaxed">Take full control of your dreamscapes. Fly, explore impossible worlds, and defy gravity in these breathtaking lucid experiences.</p>
+                            <a href="#" class="inline-block bg-teal-600 hover:bg-teal-700 text-white font-bold py-2 px-5 rounded-full text-sm shadow-md">View Dreams</a>
+                        </div>
+                    </div>
+                    <!-- Category 2 -->
+                    <div class="bg-white bg-opacity-15 rounded-xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                        <img src="https://images.pexels.com/photos/21904486/pexels-photo-21904486.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Restorative Slumbers" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3 text-indigo-200">Restorative Slumbers</h3>
+                            <p class="text-gray-300 mb-4 leading-relaxed">Wake up feeling refreshed and rejuvenated. These dreams are designed for ultimate peace, tranquility, and deep, healing sleep.</p>
+                            <a href="#" class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-5 rounded-full text-sm shadow-md">View Dreams</a>
+                        </div>
+                    </div>
+                    <!-- Category 3 -->
+                    <div class="bg-white bg-opacity-15 rounded-xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                        <img src="https://images.pexels.com/photos/7818109/pexels-photo-7818109.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Fantasy & Mythology" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3 text-purple-200">Fantasy & Mythology</h3>
+                            <p class="text-gray-300 mb-4 leading-relaxed">Step into realms of magic, mythical creatures, and epic sagas. Be the hero of your own legendary tale or witness ancient wonders.</p>
+                            <a href="#" class="inline-block bg-purple-600 hover:bg-purple-700 text-white font-bold py-2 px-5 rounded-full text-sm shadow-md">View Dreams</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Commission a Dream Section -->
+        <section id="commission" class="py-20 bg-gradient-to-br from-purple-950 to-indigo-950">
+            <div class="container mx-auto px-6 max-w-3xl">
+                <h2 class="text-4xl font-bold mb-12 text-center text-transparent bg-clip-text bg-gradient-to-r from-pink-300 to-yellow-300">Commission Your Custom Dream</h2>
+                <div class="bg-white bg-opacity-10 p-10 rounded-xl shadow-2xl backdrop-blur-sm">
+                    <p class="text-gray-300 text-lg mb-8 text-center leading-relaxed">
+                        Have a specific vision for your next nocturnal journey? Our master dream weavers are ready to craft a dream tailored precisely to your desires. Tell us everything!
+                    </p>
+                    <form class="space-y-6">
+                        <div>
+                            <label for="dream-type" class="block text-gray-200 text-lg font-medium mb-2">Dream Type:</label>
+                            <select id="dream-type" name="dream-type" class="w-full p-3 bg-gray-800 bg-opacity-60 border border-gray-700 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500 text-gray-100">
+                                <option value="" disabled selected>Select a category</option>
+                                <option value="lucid">Lucid Adventure</option>
+                                <option value="restorative">Restorative Slumber</option>
+                                <option value="fantasy">Fantasy & Mythology</option>
+                                <option value="personal">Personalized Memory</option>
+                                <option value="nightmare-cure">Nightmare Cure</option>
+                                <option value="other">Other (Describe below)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="dream-description" class="block text-gray-200 text-lg font-medium mb-2">Describe Your Dream:</label>
+                            <textarea id="dream-description" name="dream-description" rows="7" class="w-full p-3 bg-gray-800 bg-opacity-60 border border-gray-700 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500 text-gray-100 placeholder-gray-400" placeholder="e.g., I want to fly over an alien planet with two moons, meet friendly crystal beings, and explore glowing caves..."></textarea>
+                        </div>
+                        <div>
+                            <label for="keywords" class="block text-gray-200 text-lg font-medium mb-2">Keywords/Themes (optional):</label>
+                            <input type="text" id="keywords" name="keywords" class="w-full p-3 bg-gray-800 bg-opacity-60 border border-gray-700 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500 text-gray-100 placeholder-gray-400" placeholder="e.g., flying, magic, peaceful, adventure, lost treasure">
+                        </div>
+                        <div>
+                            <label for="name" class="block text-gray-200 text-lg font-medium mb-2">Your Name (optional):</label>
+                            <input type="text" id="name" name="name" class="w-full p-3 bg-gray-800 bg-opacity-60 border border-gray-700 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500 text-gray-100 placeholder-gray-400" placeholder="Your name or preferred alias">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-200 text-lg font-medium mb-2">Your Email:</label>
+                            <input type="email" id="email" name="email" required class="w-full p-3 bg-gray-800 bg-opacity-60 border border-gray-700 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500 text-gray-100 placeholder-gray-400" placeholder="your@email.com">
+                        </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-teal-500 to-blue-500 hover:from-teal-600 hover:to-blue-600 text-white font-bold py-4 px-6 rounded-md text-xl shadow-lg transform hover:scale-105 transition duration-300">
+                            Submit Dream Commission
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dream Trading Section -->
+        <section id="trade" class="py-20 bg-gradient-to-br from-indigo-900 to-blue-900 text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold mb-12 text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-orange-300">Trade Your Dreams</h2>
+                <p class="text-xl text-gray-200 mb-10 max-w-2xl mx-auto leading-relaxed">
+                    Have a dream you've experienced and want to share, or perhaps trade for a new one? Our Dream Exchange allows you to connect with other dreamers.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-4xl mx-auto">
+                    <div class="bg-white bg-opacity-10 p-8 rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+                        <img src="https://images.pexels.com/photos/6202177/pexels-photo-6202177.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Offer a Dream" class="w-full h-48 object-cover rounded-md mb-6 shadow-md">
+                        <h3 class="text-2xl font-semibold mb-3 text-orange-200">Offer a Dream</h3>
+                        <p class="text-gray-300 mb-6 leading-relaxed">Share the details of a dream you've had. Describe its vividness, emotions, and themes. Get dream credits or trade directly.</p>
+                        <a href="#" class="inline-block bg-orange-600 hover:bg-orange-700 text-white font-bold py-2 px-6 rounded-full text-lg shadow-md">List My Dream</a>
+                    </div>
+                    <div class="bg-white bg-opacity-10 p-8 rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+                        <img src="https://images.pexels.com/photos/35573749/pexels-photo-35573749.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Browse Trades" class="w-full h-48 object-cover rounded-md mb-6 shadow-md">
+                        <h3 class="text-2xl font-semibold mb-3 text-yellow-200">Browse Available Trades</h3>
+                        <p class="text-gray-300 mb-6 leading-relaxed">Explore dreams offered by other users. Find a dream that resonates with you and propose a trade.</p>
+                        <a href="#" class="inline-block bg-yellow-600 hover:bg-yellow-700 text-white font-bold py-2 px-6 rounded-full text-lg shadow-md">View Dream Exchange</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="py-20 bg-gradient-to-br from-purple-900 to-indigo-900 text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-5xl font-extrabold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-purple-400">Ready to Dream?</h2>
+                <p class="text-2xl text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed">
+                    Embark on an unparalleled journey into the depths of your subconscious. The perfect dream awaits.
+                </p>
+                <a href="#dreams" class="inline-block bg-gradient-to-r from-teal-500 to-blue-500 hover:from-teal-600 hover:to-blue-600 text-white font-bold py-4 px-10 rounded-full text-xl shadow-xl transform hover:scale-105 transition duration-300">
+                    Start Dreaming Now
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-indigo-950 bg-opacity-70 py-10 text-center text-gray-400">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-center md:justify-between items-center space-y-4 md:space-y-0">
+                <p>&copy; 2023 Dream Weaver Emporium. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#privacy" class="hover:text-gray-200 transition duration-300">Privacy Policy</a>
+                    <a href="#terms" class="hover:text-gray-200 transition duration-300">Terms of Service</a>
+                    <a href="#faq" class="hover:text-gray-200 transition duration-300">FAQ</a>
+                </div>
+            </div>
+            <div class="mt-8 text-sm">
+                <p>Designed with passion, woven with magic.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
